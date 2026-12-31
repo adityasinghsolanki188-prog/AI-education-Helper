@@ -3,6 +3,7 @@ import Hero from './Hero'
 import FindDonor from'./FindDonor'
 import BloodCard from "./BloodCard";
 import BecomeDonor from "./BecomeDonor"
+import Chatbot from "./Chatbot"
 
 function App() {
   return (
@@ -25,6 +26,7 @@ function App() {
         <BloodCard group="AB-" available="3" />
       </div><br></br>
       <BecomeDonor/>
+      <Chatbot/>
     </>
     
   )
